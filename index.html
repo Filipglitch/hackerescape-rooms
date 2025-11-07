@@ -6,22 +6,53 @@
     <title>Page Title</title>
     <meta name='viewport' content='width=device-width, initial-scale=1'>
     <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
-    <script src='main.js'></script>
+    
 </head>
 <body>
 <div class="container">
 
+
+
+
 <header class="header">
+<div class="menyListMobile" id="menuButton">
+  <div></div>
+  <div></div>
+  <div></div>
+</div>
+
 <h1>Hacker Escape Rooms</h1>
+
 <img src="data:image/png;base64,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">
 
+
+
+
+
+<div class="mobileMenu" id="mobileMenu">
+<div class="closeBtn" id="closeBtn">&times;</div>
+
+
 <ul class="listInfoTop">
-<p class="playOnline">Play online</p>
-<p class="playOnSite">Play on-site</p>
-<p class="theStory">The story</p>
-<p class="contactUs">Contact us</p>
+<li class="playOnline">Play online</li>
+<li class="playOnSite">Play on-site</li>
+<li class="theStory">The story</li>
+<li class="contactUs">Contact us</li>
 </ul>
+</div>
+
+<ul class="listInfoTopDesktop">
+<li class="playOnline">Play online</li>
+<li class="playOnSite">Play on-site</li>
+<li class="theStory">The story</li>
+<li class="contactUs">Contact us</li>
+</ul>
+
+
+
+
 </header>
+
 <img class="hdImg" src="image 2.jpg">
 <button class="on-Site-Btn">On-site challenges</button>
 <button class="onlineChallengesBtn" >Online Challenges</button>
@@ -160,5 +191,7 @@ Praeterea, ex culpa non invenies unum aut non accusatis unum. Et nihil inuitam. 
 </div> 
 </div>
 
+
+<script src='main.js'></script>
 </body>
 </html>

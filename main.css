@@ -29,6 +29,13 @@ display: none;
 }
 }
 
+@media (min-width:1200px) {
+
+.menyListMobile div {
+  display: none;
+}
+}
+
 
 
 
@@ -48,7 +55,7 @@ height: 144px;
 
 .header h1 {
         margin: 0;
-        padding: 2rem 14rem 0 0;
+        padding: 0 14rem 0 0;
         width: 78px;
         height: 84px;
         float: right;
@@ -62,7 +69,7 @@ height: 144px;
 width: 128px;
 height: 82px;
 margin: 0;
-padding: 2rem 1.5rem;
+padding: 0 1.5rem;
 }
 
 
@@ -538,6 +545,89 @@ margin: 0.5rem;
 padding: 0;
 }
 
+.menyListMobile div {
+  height: 4px;
+  background-color: white;
+  margin: 6px 0;
+border-radius: 26px;
+}
+
+.menyListMobile {
+  width: 36px;
+  display: block;
+  margin: 0 26rem;
+  padding: 0;
+}
+
+.mobileMenu {
+  position: fixed;
+  width: 440px;
+  height: 1100px;
+  top: 0;
+  left: 0;
+  background-color: #011827;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  margin-left: 20px;
+  margin-top: 5rem;
+  opacity: 0;
+}
+
+.mobileMenu.active {
+  display: flex;
+  flex-direction: column;
+  animation: mobileFade 0.5s ease forwards;
+}
+
+
+@keyframes mobileFade {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+
+
+
+
+.closeBtn {
+  position: absolute;
+  width: 36px;
+  height: 40px;
+  top: 1rem;
+  right: 1rem;
+  font-size: 4rem;
+  cursor: pointer;
+  color: white;
+}
+
+.listInfoTop {
+  list-style: none;
+  padding: 0;
+  text-align: center;
+}
+
+.listInfoTop li {
+  width: 179px;
+height: 42px;
+font-weight: 700;
+font-style: Bold;
+font-size: 36px;
+line-height: 100%;
+letter-spacing: 0%;
+
+
+  margin: 1.5rem 0;
+  cursor: pointer;
+  color: #FFFFFF;
+}
+
   }
 
 
@@ -571,18 +661,19 @@ margin-right: 29.7rem;
 margin-top: 3rem;
 }
 
-.header .listInfoTop {
+.header .listInfoTopDesktop {
 font-weight: 700;
 font-style: Bold;
-font-size: 24px;
+font-size: 23px;
 color: #FFFFFF;
 line-height: 100%;
 letter-spacing: 0%;
 text-align: center;
 padding: 0;
-margin: 0 10rem;
+margin: 4.5rem 10rem;
 display: flex;
 gap: 10rem;
+list-style: none;
 }
 
 .container .on-Site-Btn {
